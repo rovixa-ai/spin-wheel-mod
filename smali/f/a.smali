@@ -1,0 +1,109 @@
+.class public final synthetic Lf/a;
+.super Ljava/lang/Object;
+.source "R8$$SyntheticClass"
+
+# interfaces
+.implements Lkotlin/jvm/functions/Function1;
+
+
+# instance fields
+.field public final synthetic b:I
+
+.field public final synthetic c:Ljava/util/Collection;
+
+
+# direct methods
+.method public synthetic constructor <init>(ILjava/util/Collection;)V
+    .locals 0
+
+    .line 1
+    iput p1, p0, Lf/a;->b:I
+
+    .line 2
+    .line 3
+    iput-object p2, p0, Lf/a;->c:Ljava/util/Collection;
+
+    .line 4
+    .line 5
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 6
+    .line 7
+    .line 8
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 2
+
+    .line 1
+    iget-object v0, p0, Lf/a;->c:Ljava/util/Collection;
+
+    .line 2
+    .line 3
+    iget v1, p0, Lf/a;->b:I
+
+    .line 4
+    .line 5
+    packed-switch v1, :pswitch_data_0
+
+    .line 6
+    .line 7
+    .line 8
+    sget v1, Landroidx/compose/runtime/external/kotlinx/collections/immutable/implementations/immutableList/PersistentVectorBuilder;->j:I
+
+    .line 9
+    .line 10
+    invoke-interface {v0, p1}, Ljava/util/Collection;->contains(Ljava/lang/Object;)Z
+
+    .line 11
+    .line 12
+    .line 13
+    move-result p1
+
+    .line 14
+    invoke-static {p1}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    .line 15
+    .line 16
+    .line 17
+    move-result-object p1
+
+    .line 18
+    return-object p1
+
+    .line 19
+    :pswitch_0
+    sget v1, Landroidx/compose/runtime/external/kotlinx/collections/immutable/implementations/immutableList/AbstractPersistentList;->b:I
+
+    .line 20
+    .line 21
+    invoke-interface {v0, p1}, Ljava/util/Collection;->contains(Ljava/lang/Object;)Z
+
+    .line 22
+    .line 23
+    .line 24
+    move-result p1
+
+    .line 25
+    invoke-static {p1}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    .line 26
+    .line 27
+    .line 28
+    move-result-object p1
+
+    .line 29
+    return-object p1
+
+    .line 30
+    nop
+
+    .line 31
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method

@@ -1,0 +1,7 @@
+name: Singular-v12.8.0-614674ab.master
+env: release
+git_commit: 614674ab
+git_branch: master
+version_name: 12.8.0
+version_code:1
+build_date: Wed, 7 May 2025 16:27:44 +0300

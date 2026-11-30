@@ -1,0 +1,64 @@
+.class final Landroidx/compose/material/DrawerKt$rememberBottomDrawerState$2$1;
+.super Lkotlin/jvm/internal/Lambda;
+.source "Drawer.kt"
+
+# interfaces
+.implements Lkotlin/jvm/functions/Function0;
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lkotlin/jvm/internal/Lambda;",
+        "Lkotlin/jvm/functions/Function0<",
+        "Landroidx/compose/material/BottomDrawerState;",
+        ">;"
+    }
+.end annotation
+
+.annotation runtime Lkotlin/Metadata;
+    d1 = {
+        "\u0000\u0008\n\u0000\n\u0002\u0018\u0002\n\u0000\u0010\u0000\u001a\u00020\u0001H\n\u00a2\u0006\u0002\u0008\u0002"
+    }
+    d2 = {
+        "<anonymous>",
+        "Landroidx/compose/material/BottomDrawerState;",
+        "invoke"
+    }
+    k = 0x3
+    mv = {
+        0x1,
+        0x8,
+        0x0
+    }
+    xi = 0x30
+.end annotation
+
+
+# virtual methods
+.method public final invoke()Ljava/lang/Object;
+    .locals 2
+
+    .line 1
+    const/4 v0, 0x0
+
+    .line 2
+    sget v1, Landroidx/compose/material/DrawerKt;->a:F
+
+    .line 3
+    .line 4
+    new-instance v1, Landroidx/compose/material/BottomDrawerState;
+
+    .line 5
+    .line 6
+    invoke-direct {v1, v0, v0}, Landroidx/compose/material/BottomDrawerState;-><init>(Landroidx/compose/material/BottomDrawerValue;Lkotlin/jvm/functions/Function1;)V
+
+    .line 7
+    .line 8
+    .line 9
+    iput-object v0, v1, Landroidx/compose/material/BottomDrawerState;->b:Landroidx/compose/ui/unit/Density;
+
+    .line 10
+    .line 11
+    return-object v1
+.end method

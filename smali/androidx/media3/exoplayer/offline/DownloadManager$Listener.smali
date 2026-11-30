@@ -1,0 +1,14 @@
+.class public interface abstract Landroidx/media3/exoplayer/offline/DownloadManager$Listener;
+.super Ljava/lang/Object;
+.source "DownloadManager.java"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Landroidx/media3/exoplayer/offline/DownloadManager;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x609
+    name = "Listener"
+.end annotation

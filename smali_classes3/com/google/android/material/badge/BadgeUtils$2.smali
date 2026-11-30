@@ -1,0 +1,20 @@
+.class Lcom/google/android/material/badge/BadgeUtils$2;
+.super Landroidx/core/view/AccessibilityDelegateCompat;
+.source "BadgeUtils.java"
+
+
+# virtual methods
+.method public final onInitializeAccessibilityNodeInfo(Landroid/view/View;Landroidx/core/view/accessibility/AccessibilityNodeInfoCompat;)V
+    .locals 0
+
+    .line 1
+    invoke-super {p0, p1, p2}, Landroidx/core/view/AccessibilityDelegateCompat;->onInitializeAccessibilityNodeInfo(Landroid/view/View;Landroidx/core/view/accessibility/AccessibilityNodeInfoCompat;)V
+
+    .line 2
+    .line 3
+    .line 4
+    const/4 p1, 0x0
+
+    .line 5
+    throw p1
+.end method

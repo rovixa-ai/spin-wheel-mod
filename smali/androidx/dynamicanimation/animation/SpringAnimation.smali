@@ -1,0 +1,25 @@
+.class public final Landroidx/dynamicanimation/animation/SpringAnimation;
+.super Landroidx/dynamicanimation/animation/DynamicAnimation;
+.source "SpringAnimation.java"
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Landroidx/dynamicanimation/animation/DynamicAnimation<",
+        "Landroidx/dynamicanimation/animation/SpringAnimation;",
+        ">;"
+    }
+.end annotation
+
+
+# virtual methods
+.method public final b(J)Z
+    .locals 0
+
+    .line 1
+    const/4 p1, 0x0
+
+    .line 2
+    throw p1
+.end method

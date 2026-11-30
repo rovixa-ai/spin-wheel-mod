@@ -1,0 +1,105 @@
+.class final Landroidx/compose/material/DragGestureDetectorCopyKt$awaitHorizontalPointerSlopOrCancellation$1;
+.super Lkotlin/coroutines/jvm/internal/ContinuationImpl;
+.source "DragGestureDetectorCopy.kt"
+
+
+# annotations
+.annotation runtime Lkotlin/Metadata;
+    k = 0x3
+    mv = {
+        0x1,
+        0x8,
+        0x0
+    }
+    xi = 0x30
+.end annotation
+
+.annotation runtime Lkotlin/coroutines/jvm/internal/DebugMetadata;
+    c = "androidx.compose.material.DragGestureDetectorCopyKt"
+    f = "DragGestureDetectorCopy.kt"
+    l = {
+        0x7c,
+        0xa2
+    }
+    m = "awaitHorizontalPointerSlopOrCancellation-gDDlDlE"
+.end annotation
+
+
+# instance fields
+.field public l:Lkotlin/jvm/functions/Function2;
+
+.field public m:Landroidx/compose/ui/input/pointer/AwaitPointerEventScope;
+
+.field public n:Lkotlin/jvm/internal/Ref$LongRef;
+
+.field public o:Landroidx/compose/ui/input/pointer/PointerInputChange;
+
+.field public p:F
+
+.field public q:F
+
+.field public synthetic r:Ljava/lang/Object;
+
+.field public s:I
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    const/4 p0, 0x0
+
+    throw p0
+.end method
+
+
+# virtual methods
+.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 6
+
+    .line 1
+    iput-object p1, p0, Landroidx/compose/material/DragGestureDetectorCopyKt$awaitHorizontalPointerSlopOrCancellation$1;->r:Ljava/lang/Object;
+
+    .line 2
+    .line 3
+    iget p1, p0, Landroidx/compose/material/DragGestureDetectorCopyKt$awaitHorizontalPointerSlopOrCancellation$1;->s:I
+
+    .line 4
+    .line 5
+    const/high16 v0, -0x80000000
+
+    .line 6
+    .line 7
+    or-int/2addr p1, v0
+
+    .line 8
+    iput p1, p0, Landroidx/compose/material/DragGestureDetectorCopyKt$awaitHorizontalPointerSlopOrCancellation$1;->s:I
+
+    .line 9
+    .line 10
+    const/4 v0, 0x0
+
+    .line 11
+    const-wide/16 v1, 0x0
+
+    .line 12
+    .line 13
+    const/4 v3, 0x0
+
+    .line 14
+    const/4 v4, 0x0
+
+    .line 15
+    move-object v5, p0
+
+    .line 16
+    invoke-static/range {v0 .. v5}, Landroidx/compose/material/DragGestureDetectorCopyKt;->a(Landroidx/compose/ui/input/pointer/AwaitPointerEventScope;JILkotlin/jvm/functions/Function2;Lkotlin/coroutines/jvm/internal/ContinuationImpl;)Ljava/lang/Object;
+
+    .line 17
+    .line 18
+    .line 19
+    move-result-object p1
+
+    .line 20
+    return-object p1
+.end method

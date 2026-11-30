@@ -1,0 +1,60 @@
+.class public final Landroidx/collection/MutableFloatList;
+.super Landroidx/collection/FloatList;
+.source "FloatList.kt"
+
+
+# annotations
+.annotation runtime Lkotlin/Metadata;
+    d1 = {
+        "\u0000\n\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\u0018\u00002\u00020\u0001\u00a8\u0006\u0002"
+    }
+    d2 = {
+        "Landroidx/collection/MutableFloatList;",
+        "Landroidx/collection/FloatList;",
+        "collection"
+    }
+    k = 0x1
+    mv = {
+        0x1,
+        0x9,
+        0x0
+    }
+    xi = 0x30
+.end annotation
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 1
+
+    const/16 v0, 0x10
+
+    .line 5
+    invoke-direct {p0, v0}, Landroidx/collection/MutableFloatList;-><init>(I)V
+
+    return-void
+.end method
+
+.method public constructor <init>(I)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    if-nez p1, :cond_0
+
+    .line 2
+    sget-object p1, Landroidx/collection/FloatSetKt;->a:[F
+
+    goto :goto_0
+
+    .line 3
+    :cond_0
+    new-array p1, p1, [F
+
+    .line 4
+    :goto_0
+    iput-object p1, p0, Landroidx/collection/FloatList;->a:[F
+
+    return-void
+.end method

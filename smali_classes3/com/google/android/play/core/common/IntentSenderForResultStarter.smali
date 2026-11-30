@@ -1,0 +1,3 @@
+.class public interface abstract Lcom/google/android/play/core/common/IntentSenderForResultStarter;
+.super Ljava/lang/Object;
+.source "com.google.android.play:core-common@@2.0.3"

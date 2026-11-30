@@ -1,0 +1,647 @@
+.class public final Lcom/yandex/div2/DivFilterJsonParser$TemplateParserImpl;
+.super Ljava/lang/Object;
+.source "DivFilterJsonParser.kt"
+
+# interfaces
+.implements Lcom/yandex/div/serialization/Parser;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/yandex/div2/DivFilterJsonParser;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = "TemplateParserImpl"
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Ljava/lang/Object;",
+        "Lcom/yandex/div/serialization/Parser<",
+        "Lorg/json/JSONObject;",
+        "Lcom/yandex/div2/DivFilterTemplate;",
+        ">;"
+    }
+.end annotation
+
+.annotation runtime Lkotlin/Metadata;
+    d1 = {
+        "\u0000\u0012\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\u0018\u00002\u000e\u0012\u0004\u0012\u00020\u0002\u0012\u0004\u0012\u00020\u00030\u0001\u00a8\u0006\u0004"
+    }
+    d2 = {
+        "Lcom/yandex/div2/DivFilterJsonParser$TemplateParserImpl;",
+        "Lcom/yandex/div/serialization/Parser;",
+        "Lorg/json/JSONObject;",
+        "Lcom/yandex/div2/DivFilterTemplate;",
+        "div-data_release"
+    }
+    k = 0x1
+    mv = {
+        0x1,
+        0x8,
+        0x0
+    }
+    xi = 0x30
+.end annotation
+
+
+# instance fields
+.field public final a:Lcom/yandex/div2/JsonParserComponent;
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+.end field
+
+
+# direct methods
+.method public constructor <init>(Lcom/yandex/div2/JsonParserComponent;)V
+    .locals 0
+    .param p1    # Lcom/yandex/div2/JsonParserComponent;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    iput-object p1, p0, Lcom/yandex/div2/DivFilterJsonParser$TemplateParserImpl;->a:Lcom/yandex/div2/JsonParserComponent;
+
+    .line 5
+    .line 6
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a(Lcom/yandex/div/serialization/ParsingContext;Lorg/json/JSONObject;)Lcom/yandex/div2/DivFilterTemplate;
+    .locals 7
+    .param p1    # Lcom/yandex/div/serialization/ParsingContext;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .param p2    # Lorg/json/JSONObject;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Lcom/yandex/div/json/ParsingException;
+        }
+    .end annotation
+
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+
+    .line 1
+    const-string v0, "type"
+
+    .line 2
+    .line 3
+    invoke-static {p1, p2, v0}, Lcom/yandex/div/internal/parser/JsonPropertyParser;->readString(Lcom/yandex/div/serialization/ParsingContext;Lorg/json/JSONObject;Ljava/lang/String;)Ljava/lang/String;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v1
+
+    .line 7
+    invoke-interface {p1}, Lcom/yandex/div/serialization/ParsingContext;->getTemplates()Lcom/yandex/div/json/templates/TemplateProvider;
+
+    .line 8
+    .line 9
+    .line 10
+    move-result-object v2
+
+    .line 11
+    invoke-interface {v2, v1}, Lcom/yandex/div/json/templates/TemplateProvider;->get(Ljava/lang/String;)Lcom/yandex/div/data/EntityTemplate;
+
+    .line 12
+    .line 13
+    .line 14
+    move-result-object v2
+
+    .line 15
+    instance-of v3, v2, Lcom/yandex/div2/DivFilterTemplate;
+
+    .line 16
+    .line 17
+    const/4 v4, 0x0
+
+    .line 18
+    if-eqz v3, :cond_0
+
+    .line 19
+    .line 20
+    check-cast v2, Lcom/yandex/div2/DivFilterTemplate;
+
+    .line 21
+    .line 22
+    goto :goto_0
+
+    .line 23
+    :cond_0
+    move-object v2, v4
+
+    .line 24
+    :goto_0
+    const-string v3, "rtl_mirror"
+
+    .line 25
+    .line 26
+    const-string v5, "blur"
+
+    .line 27
+    .line 28
+    if-eqz v2, :cond_3
+
+    .line 29
+    .line 30
+    instance-of v1, v2, Lcom/yandex/div2/DivFilterTemplate$Blur;
+
+    .line 31
+    .line 32
+    if-eqz v1, :cond_1
+
+    .line 33
+    .line 34
+    move-object v1, v5
+
+    .line 35
+    goto :goto_1
+
+    .line 36
+    :cond_1
+    instance-of v1, v2, Lcom/yandex/div2/DivFilterTemplate$RtlMirror;
+
+    .line 37
+    .line 38
+    if-eqz v1, :cond_2
+
+    .line 39
+    .line 40
+    move-object v1, v3
+
+    .line 41
+    goto :goto_1
+
+    .line 42
+    :cond_2
+    new-instance p1, Lkotlin/NoWhenBranchMatchedException;
+
+    .line 43
+    .line 44
+    invoke-direct {p1}, Lkotlin/NoWhenBranchMatchedException;-><init>()V
+
+    .line 45
+    .line 46
+    .line 47
+    throw p1
+
+    .line 48
+    :cond_3
+    :goto_1
+    invoke-static {v1, v5}, Lkotlin/jvm/internal/Intrinsics;->c(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    .line 49
+    .line 50
+    .line 51
+    move-result v5
+
+    .line 52
+    iget-object v6, p0, Lcom/yandex/div2/DivFilterJsonParser$TemplateParserImpl;->a:Lcom/yandex/div2/JsonParserComponent;
+
+    .line 53
+    .line 54
+    if-eqz v5, :cond_7
+
+    .line 55
+    .line 56
+    new-instance v0, Lcom/yandex/div2/DivFilterTemplate$Blur;
+
+    .line 57
+    .line 58
+    iget-object v1, v6, Lcom/yandex/div2/JsonParserComponent;->J1:Lkotlin/Lazy;
+
+    .line 59
+    .line 60
+    invoke-interface {v1}, Lkotlin/Lazy;->getValue()Ljava/lang/Object;
+
+    .line 61
+    .line 62
+    .line 63
+    move-result-object v1
+
+    .line 64
+    check-cast v1, Lcom/yandex/div2/DivBlurJsonParser$TemplateParserImpl;
+
+    .line 65
+    .line 66
+    if-eqz v2, :cond_6
+
+    .line 67
+    .line 68
+    instance-of v3, v2, Lcom/yandex/div2/DivFilterTemplate$Blur;
+
+    .line 69
+    .line 70
+    if-eqz v3, :cond_4
+
+    .line 71
+    .line 72
+    check-cast v2, Lcom/yandex/div2/DivFilterTemplate$Blur;
+
+    .line 73
+    .line 74
+    iget-object v2, v2, Lcom/yandex/div2/DivFilterTemplate$Blur;->b:Lcom/yandex/div2/DivBlurTemplate;
+
+    .line 75
+    .line 76
+    :goto_2
+    move-object v4, v2
+
+    .line 77
+    goto :goto_3
+
+    .line 78
+    :cond_4
+    instance-of v3, v2, Lcom/yandex/div2/DivFilterTemplate$RtlMirror;
+
+    .line 79
+    .line 80
+    if-eqz v3, :cond_5
+
+    .line 81
+    .line 82
+    check-cast v2, Lcom/yandex/div2/DivFilterTemplate$RtlMirror;
+
+    .line 83
+    .line 84
+    iget-object v2, v2, Lcom/yandex/div2/DivFilterTemplate$RtlMirror;->b:Lcom/yandex/div2/DivFilterRtlMirrorTemplate;
+
+    .line 85
+    .line 86
+    goto :goto_2
+
+    .line 87
+    :cond_5
+    new-instance p1, Lkotlin/NoWhenBranchMatchedException;
+
+    .line 88
+    .line 89
+    invoke-direct {p1}, Lkotlin/NoWhenBranchMatchedException;-><init>()V
+
+    .line 90
+    .line 91
+    .line 92
+    throw p1
+
+    .line 93
+    :cond_6
+    :goto_3
+    check-cast v4, Lcom/yandex/div2/DivBlurTemplate;
+
+    .line 94
+    .line 95
+    invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 96
+    .line 97
+    .line 98
+    invoke-static {p1, v4, p2}, Lcom/yandex/div2/DivBlurJsonParser$TemplateParserImpl;->a(Lcom/yandex/div/serialization/ParsingContext;Lcom/yandex/div2/DivBlurTemplate;Lorg/json/JSONObject;)Lcom/yandex/div2/DivBlurTemplate;
+
+    .line 99
+    .line 100
+    .line 101
+    move-result-object p1
+
+    .line 102
+    invoke-direct {v0, p1}, Lcom/yandex/div2/DivFilterTemplate$Blur;-><init>(Lcom/yandex/div2/DivBlurTemplate;)V
+
+    .line 103
+    .line 104
+    .line 105
+    return-object v0
+
+    .line 106
+    :cond_7
+    invoke-static {v1, v3}, Lkotlin/jvm/internal/Intrinsics;->c(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    .line 107
+    .line 108
+    .line 109
+    move-result p1
+
+    .line 110
+    if-eqz p1, :cond_b
+
+    .line 111
+    .line 112
+    new-instance p1, Lcom/yandex/div2/DivFilterTemplate$RtlMirror;
+
+    .line 113
+    .line 114
+    iget-object p2, v6, Lcom/yandex/div2/JsonParserComponent;->j3:Lkotlin/Lazy;
+
+    .line 115
+    .line 116
+    invoke-interface {p2}, Lkotlin/Lazy;->getValue()Ljava/lang/Object;
+
+    .line 117
+    .line 118
+    .line 119
+    move-result-object p2
+
+    .line 120
+    check-cast p2, Lcom/yandex/div2/DivFilterRtlMirrorJsonParser$TemplateParserImpl;
+
+    .line 121
+    .line 122
+    if-eqz v2, :cond_a
+
+    .line 123
+    .line 124
+    instance-of v0, v2, Lcom/yandex/div2/DivFilterTemplate$Blur;
+
+    .line 125
+    .line 126
+    if-eqz v0, :cond_8
+
+    .line 127
+    .line 128
+    check-cast v2, Lcom/yandex/div2/DivFilterTemplate$Blur;
+
+    .line 129
+    .line 130
+    iget-object v0, v2, Lcom/yandex/div2/DivFilterTemplate$Blur;->b:Lcom/yandex/div2/DivBlurTemplate;
+
+    .line 131
+    .line 132
+    :goto_4
+    move-object v4, v0
+
+    .line 133
+    goto :goto_5
+
+    .line 134
+    :cond_8
+    instance-of v0, v2, Lcom/yandex/div2/DivFilterTemplate$RtlMirror;
+
+    .line 135
+    .line 136
+    if-eqz v0, :cond_9
+
+    .line 137
+    .line 138
+    check-cast v2, Lcom/yandex/div2/DivFilterTemplate$RtlMirror;
+
+    .line 139
+    .line 140
+    iget-object v0, v2, Lcom/yandex/div2/DivFilterTemplate$RtlMirror;->b:Lcom/yandex/div2/DivFilterRtlMirrorTemplate;
+
+    .line 141
+    .line 142
+    goto :goto_4
+
+    .line 143
+    :cond_9
+    new-instance p1, Lkotlin/NoWhenBranchMatchedException;
+
+    .line 144
+    .line 145
+    invoke-direct {p1}, Lkotlin/NoWhenBranchMatchedException;-><init>()V
+
+    .line 146
+    .line 147
+    .line 148
+    throw p1
+
+    .line 149
+    :cond_a
+    :goto_5
+    check-cast v4, Lcom/yandex/div2/DivFilterRtlMirrorTemplate;
+
+    .line 150
+    .line 151
+    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 152
+    .line 153
+    .line 154
+    new-instance p2, Lcom/yandex/div2/DivFilterRtlMirrorTemplate;
+
+    .line 155
+    .line 156
+    invoke-direct {p2}, Lcom/yandex/div2/DivFilterRtlMirrorTemplate;-><init>()V
+
+    .line 157
+    .line 158
+    .line 159
+    invoke-direct {p1, p2}, Lcom/yandex/div2/DivFilterTemplate$RtlMirror;-><init>(Lcom/yandex/div2/DivFilterRtlMirrorTemplate;)V
+
+    .line 160
+    .line 161
+    .line 162
+    return-object p1
+
+    .line 163
+    :cond_b
+    invoke-static {p2, v0, v1}, Lcom/yandex/div/json/ParsingExceptionKt;->typeMismatch(Lorg/json/JSONObject;Ljava/lang/String;Ljava/lang/Object;)Lcom/yandex/div/json/ParsingException;
+
+    .line 164
+    .line 165
+    .line 166
+    move-result-object p1
+
+    .line 167
+    throw p1
+.end method
+
+.method public final b(Lcom/yandex/div/serialization/ParsingContext;Lcom/yandex/div2/DivFilterTemplate;)Lorg/json/JSONObject;
+    .locals 2
+    .param p1    # Lcom/yandex/div/serialization/ParsingContext;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .param p2    # Lcom/yandex/div2/DivFilterTemplate;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Lcom/yandex/div/json/ParsingException;
+        }
+    .end annotation
+
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+
+    .line 1
+    instance-of v0, p2, Lcom/yandex/div2/DivFilterTemplate$Blur;
+
+    .line 2
+    .line 3
+    iget-object v1, p0, Lcom/yandex/div2/DivFilterJsonParser$TemplateParserImpl;->a:Lcom/yandex/div2/JsonParserComponent;
+
+    .line 4
+    .line 5
+    if-eqz v0, :cond_0
+
+    .line 6
+    .line 7
+    iget-object v0, v1, Lcom/yandex/div2/JsonParserComponent;->J1:Lkotlin/Lazy;
+
+    .line 8
+    .line 9
+    invoke-interface {v0}, Lkotlin/Lazy;->getValue()Ljava/lang/Object;
+
+    .line 10
+    .line 11
+    .line 12
+    move-result-object v0
+
+    .line 13
+    check-cast v0, Lcom/yandex/div2/DivBlurJsonParser$TemplateParserImpl;
+
+    .line 14
+    .line 15
+    check-cast p2, Lcom/yandex/div2/DivFilterTemplate$Blur;
+
+    .line 16
+    .line 17
+    iget-object p2, p2, Lcom/yandex/div2/DivFilterTemplate$Blur;->b:Lcom/yandex/div2/DivBlurTemplate;
+
+    .line 18
+    .line 19
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 20
+    .line 21
+    .line 22
+    invoke-static {p1, p2}, Lcom/yandex/div2/DivBlurJsonParser$TemplateParserImpl;->b(Lcom/yandex/div/serialization/ParsingContext;Lcom/yandex/div2/DivBlurTemplate;)Lorg/json/JSONObject;
+
+    .line 23
+    .line 24
+    .line 25
+    move-result-object p1
+
+    .line 26
+    return-object p1
+
+    .line 27
+    :cond_0
+    instance-of v0, p2, Lcom/yandex/div2/DivFilterTemplate$RtlMirror;
+
+    .line 28
+    .line 29
+    if-eqz v0, :cond_1
+
+    .line 30
+    .line 31
+    iget-object v0, v1, Lcom/yandex/div2/JsonParserComponent;->j3:Lkotlin/Lazy;
+
+    .line 32
+    .line 33
+    invoke-interface {v0}, Lkotlin/Lazy;->getValue()Ljava/lang/Object;
+
+    .line 34
+    .line 35
+    .line 36
+    move-result-object v0
+
+    .line 37
+    check-cast v0, Lcom/yandex/div2/DivFilterRtlMirrorJsonParser$TemplateParserImpl;
+
+    .line 38
+    .line 39
+    check-cast p2, Lcom/yandex/div2/DivFilterTemplate$RtlMirror;
+
+    .line 40
+    .line 41
+    iget-object p2, p2, Lcom/yandex/div2/DivFilterTemplate$RtlMirror;->b:Lcom/yandex/div2/DivFilterRtlMirrorTemplate;
+
+    .line 42
+    .line 43
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 44
+    .line 45
+    .line 46
+    new-instance p2, Lorg/json/JSONObject;
+
+    .line 47
+    .line 48
+    invoke-direct {p2}, Lorg/json/JSONObject;-><init>()V
+
+    .line 49
+    .line 50
+    .line 51
+    const-string v0, "type"
+
+    .line 52
+    .line 53
+    const-string v1, "rtl_mirror"
+
+    .line 54
+    .line 55
+    invoke-static {p1, p2, v0, v1}, Lcom/yandex/div/internal/parser/JsonPropertyParser;->write(Lcom/yandex/div/serialization/ParsingContext;Lorg/json/JSONObject;Ljava/lang/String;Ljava/lang/Object;)V
+
+    .line 56
+    .line 57
+    .line 58
+    return-object p2
+
+    .line 59
+    :cond_1
+    new-instance p1, Lkotlin/NoWhenBranchMatchedException;
+
+    .line 60
+    .line 61
+    invoke-direct {p1}, Lkotlin/NoWhenBranchMatchedException;-><init>()V
+
+    .line 62
+    .line 63
+    .line 64
+    throw p1
+.end method
+
+.method public final bridge synthetic deserialize(Lcom/yandex/div/serialization/ParsingContext;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 0
+
+    .line 1
+    check-cast p2, Lorg/json/JSONObject;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0, p1, p2}, Lcom/yandex/div2/DivFilterJsonParser$TemplateParserImpl;->a(Lcom/yandex/div/serialization/ParsingContext;Lorg/json/JSONObject;)Lcom/yandex/div2/DivFilterTemplate;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p1
+
+    .line 7
+    return-object p1
+.end method
+
+.method public final bridge synthetic serialize(Lcom/yandex/div/serialization/ParsingContext;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 0
+
+    .line 1
+    check-cast p2, Lcom/yandex/div2/DivFilterTemplate;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0, p1, p2}, Lcom/yandex/div2/DivFilterJsonParser$TemplateParserImpl;->b(Lcom/yandex/div/serialization/ParsingContext;Lcom/yandex/div2/DivFilterTemplate;)Lorg/json/JSONObject;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p1
+
+    .line 7
+    return-object p1
+.end method

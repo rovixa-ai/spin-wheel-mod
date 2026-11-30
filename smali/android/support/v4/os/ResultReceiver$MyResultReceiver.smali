@@ -1,0 +1,36 @@
+.class Landroid/support/v4/os/ResultReceiver$MyResultReceiver;
+.super Landroid/support/v4/os/IResultReceiver$Stub;
+.source "ResultReceiver.java"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Landroid/support/v4/os/ResultReceiver;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x1
+    name = "MyResultReceiver"
+.end annotation
+
+
+# instance fields
+.field public final synthetic c:Landroid/support/v4/os/ResultReceiver;
+
+
+# direct methods
+.method public constructor <init>(Landroid/support/v4/os/ResultReceiver;)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Landroid/support/v4/os/ResultReceiver$MyResultReceiver;->c:Landroid/support/v4/os/ResultReceiver;
+
+    .line 2
+    .line 3
+    invoke-direct {p0}, Landroid/support/v4/os/IResultReceiver$Stub;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method

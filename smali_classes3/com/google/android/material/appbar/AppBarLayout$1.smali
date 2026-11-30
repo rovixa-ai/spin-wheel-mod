@@ -1,0 +1,18 @@
+.class Lcom/google/android/material/appbar/AppBarLayout$1;
+.super Ljava/lang/Object;
+.source "AppBarLayout.java"
+
+# interfaces
+.implements Landroidx/core/view/OnApplyWindowInsetsListener;
+
+
+# virtual methods
+.method public final onApplyWindowInsets(Landroid/view/View;Landroidx/core/view/WindowInsetsCompat;)Landroidx/core/view/WindowInsetsCompat;
+    .locals 0
+
+    .line 1
+    const/4 p1, 0x0
+
+    .line 2
+    throw p1
+.end method

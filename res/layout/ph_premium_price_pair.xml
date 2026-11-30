@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="@dimen/ph_premium_price_text_size" android:gravity="center" android:id="@id/tvPriceOld" android:layout_width="0.0dp" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toStartOf="@id/tvPriceCurrent" app:layout_constraintHorizontal_chainStyle="packed" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:layout_constraintWidth_default="wrap" style="@style/PhSmallFont" />
+    <TextView android:textSize="@dimen/ph_premium_price_text_size" android:gravity="center" android:id="@id/tvPriceCurrent" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginStart="@dimen/ph_premium_price_pair_gap" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toEndOf="@id/tvPriceOld" app:layout_constraintTop_toTopOf="parent" app:layout_constraintWidth_default="wrap" style="@style/PhSmallFont" />
+</androidx.constraintlayout.widget.ConstraintLayout>

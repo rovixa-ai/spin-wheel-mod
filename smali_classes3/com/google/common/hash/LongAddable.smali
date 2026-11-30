@@ -1,0 +1,16 @@
+.class interface abstract Lcom/google/common/hash/LongAddable;
+.super Ljava/lang/Object;
+.source "LongAddable.java"
+
+
+# annotations
+.annotation runtime Lcom/google/common/hash/ElementTypesAreNonnullByDefault;
+.end annotation
+
+
+# virtual methods
+.method public abstract a()V
+.end method
+
+.method public abstract add(J)V
+.end method

@@ -1,0 +1,40 @@
+.class public final Lio/reactivex/internal/operators/single/SingleMaterialize;
+.super Lio/reactivex/Single;
+.source "SingleMaterialize.java"
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "<T:",
+        "Ljava/lang/Object;",
+        ">",
+        "Lio/reactivex/Single<",
+        "Lio/reactivex/Notification<",
+        "TT;>;>;"
+    }
+.end annotation
+
+.annotation build Lio/reactivex/annotations/Experimental;
+.end annotation
+
+
+# virtual methods
+.method public final b(Lio/reactivex/SingleObserver;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lio/reactivex/SingleObserver<",
+            "-",
+            "Lio/reactivex/Notification<",
+            "TT;>;>;)V"
+        }
+    .end annotation
+
+    .line 1
+    const/4 p1, 0x0
+
+    .line 2
+    throw p1
+.end method

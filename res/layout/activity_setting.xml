@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:tag="layout/activity_setting_0" android:background="@color/color_background" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:id="@id/layoutBar" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="44.0dp" android:layout_marginHorizontal="16.0dp">
+        <androidx.appcompat.widget.AppCompatImageView android:id="@id/icBack" android:padding="8.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_arrow_left" android:tint="@color/black" />
+        <androidx.appcompat.widget.AppCompatTextView android:textSize="20.0sp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/setting" android:layout_centerInParent="true" android:fontFamily="@font/poppins_semibold" />
+    </RelativeLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/layout1" android:background="@drawable/bg_setting" android:layout_width="match_parent" android:layout_height="480.0dp" android:layout_marginTop="12.0dp" android:layout_below="@id/layoutBar" android:layout_marginHorizontal="16.0dp">
+        <RelativeLayout android:id="@id/layoutNotification" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginHorizontal="12.0dp">
+            <androidx.appcompat.widget.AppCompatImageView android:id="@id/iconNotification" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/icon_music" android:layout_centerVertical="true" />
+            <androidx.appcompat.widget.AppCompatTextView android:textSize="16.0sp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/music" android:layout_centerVertical="true" android:fontFamily="@font/poppins_regular" android:layout_marginStart="8.0dp" android:layout_toEndOf="@id/iconNotification" />
+            <com.suke.widget.SwitchButton android:id="@id/switchNotification" android:layout_width="48.0dp" android:layout_height="30.0dp" android:layout_centerVertical="true" android:layout_alignParentEnd="true" app:sb_checked="true" app:sb_checked_color="#017dff" app:sb_show_indicator="false" />
+        </RelativeLayout>
+        <androidx.appcompat.widget.AppCompatImageView android:layout_width="match_parent" android:layout_height="1.0dp" android:src="@drawable/image_line" android:layout_marginHorizontal="12.0dp" />
+        <RelativeLayout android:id="@id/layoutPremium" android:visibility="visible" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginHorizontal="12.0dp">
+            <androidx.appcompat.widget.AppCompatImageView android:id="@id/iconPremium" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_premium" android:layout_centerVertical="true" />
+            <androidx.appcompat.widget.AppCompatTextView android:textSize="16.0sp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/upgrade_to_premium" android:layout_centerVertical="true" android:fontFamily="@font/poppins_regular" android:layout_marginStart="8.0dp" android:layout_toEndOf="@id/iconPremium" />
+        </RelativeLayout>
+        <androidx.appcompat.widget.AppCompatImageView android:layout_width="match_parent" android:layout_height="1.0dp" android:src="@drawable/image_line" android:layout_marginHorizontal="12.0dp" />
+        <RelativeLayout android:id="@id/layoutConsent" android:visibility="visible" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginHorizontal="12.0dp">
+            <androidx.appcompat.widget.AppCompatImageView android:id="@id/iconConsent" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/icon_consent" android:layout_centerVertical="true" />
+            <androidx.appcompat.widget.AppCompatTextView android:textSize="16.0sp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/ph_personalized_ads" android:layout_centerVertical="true" android:fontFamily="@font/poppins_regular" android:layout_marginStart="8.0dp" android:layout_toEndOf="@id/iconConsent" />
+        </RelativeLayout>
+        <androidx.appcompat.widget.AppCompatImageView android:layout_width="match_parent" android:layout_height="1.0dp" android:src="@drawable/image_line" android:layout_marginHorizontal="12.0dp" />
+        <RelativeLayout android:id="@id/layoutLanguage" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginHorizontal="12.0dp">
+            <androidx.appcompat.widget.AppCompatImageView android:id="@id/iconLanguage" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/icon_language" android:layout_centerVertical="true" />
+            <androidx.appcompat.widget.AppCompatTextView android:textSize="16.0sp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/language" android:layout_centerVertical="true" android:fontFamily="@font/poppins_regular" android:layout_marginStart="8.0dp" android:layout_toEndOf="@id/iconLanguage" />
+            <androidx.appcompat.widget.AppCompatTextView android:textSize="14.0sp" android:gravity="center" android:id="@id/textLanguage" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="English" android:drawablePadding="8.0dp" android:layout_centerVertical="true" android:drawableEnd="@drawable/icon_right_arrow" android:fontFamily="@font/poppins_regular" android:layout_alignParentEnd="true" />
+        </RelativeLayout>
+        <androidx.appcompat.widget.AppCompatImageView android:layout_width="match_parent" android:layout_height="1.0dp" android:src="@drawable/image_line" android:layout_marginHorizontal="12.0dp" />
+        <RelativeLayout android:id="@id/layoutRate" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginHorizontal="12.0dp">
+            <androidx.appcompat.widget.AppCompatImageView android:id="@id/iconRate" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/icon_rate" android:layout_centerVertical="true" />
+            <androidx.appcompat.widget.AppCompatTextView android:textSize="16.0sp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/rate_us" android:layout_centerVertical="true" android:fontFamily="@font/poppins_regular" android:layout_marginStart="8.0dp" android:layout_toEndOf="@id/iconRate" />
+        </RelativeLayout>
+        <androidx.appcompat.widget.AppCompatImageView android:layout_width="match_parent" android:layout_height="1.0dp" android:src="@drawable/image_line" android:layout_marginHorizontal="12.0dp" />
+        <RelativeLayout android:id="@id/layoutShare" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginHorizontal="12.0dp">
+            <androidx.appcompat.widget.AppCompatImageView android:id="@id/iconShare" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/icon_share" android:layout_centerVertical="true" />
+            <androidx.appcompat.widget.AppCompatTextView android:textSize="16.0sp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/share_with_friend" android:layout_centerVertical="true" android:fontFamily="@font/poppins_regular" android:layout_marginStart="8.0dp" android:layout_toEndOf="@id/iconShare" />
+        </RelativeLayout>
+        <androidx.appcompat.widget.AppCompatImageView android:layout_width="match_parent" android:layout_height="1.0dp" android:src="@drawable/image_line" android:layout_marginHorizontal="12.0dp" />
+        <RelativeLayout android:id="@id/layoutFeedback" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginHorizontal="12.0dp">
+            <androidx.appcompat.widget.AppCompatImageView android:id="@id/iconFeedback" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/icon_feedback" android:layout_centerVertical="true" />
+            <androidx.appcompat.widget.AppCompatTextView android:textSize="16.0sp" android:id="@id/feedback_label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/ph_customer_support" android:layout_centerVertical="true" android:fontFamily="@font/poppins_regular" android:layout_marginStart="8.0dp" android:layout_toEndOf="@id/iconFeedback" />
+        </RelativeLayout>
+        <androidx.appcompat.widget.AppCompatImageView android:layout_width="match_parent" android:layout_height="1.0dp" android:src="@drawable/image_line" android:layout_marginHorizontal="12.0dp" />
+        <RelativeLayout android:id="@id/layoutPolicy" android:visibility="visible" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginHorizontal="12.0dp">
+            <androidx.appcompat.widget.AppCompatImageView android:id="@id/iconPolicy" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/icon_policy" android:layout_centerVertical="true" />
+            <androidx.appcompat.widget.AppCompatTextView android:textSize="16.0sp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/privacy_policy" android:layout_centerVertical="true" android:fontFamily="@font/poppins_regular" android:layout_marginStart="8.0dp" android:layout_toEndOf="@id/iconPolicy" />
+        </RelativeLayout>
+        <androidx.appcompat.widget.AppCompatImageView android:layout_width="match_parent" android:layout_height="1.0dp" android:src="@drawable/image_line" android:layout_marginHorizontal="12.0dp" />
+        <RelativeLayout android:id="@id/layoutTerms" android:visibility="visible" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginHorizontal="12.0dp">
+            <androidx.appcompat.widget.AppCompatImageView android:id="@id/iconTerms" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/icon_terms" android:layout_centerVertical="true" />
+            <androidx.appcompat.widget.AppCompatTextView android:textSize="16.0sp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/ph_terms" android:layout_centerVertical="true" android:fontFamily="@font/poppins_regular" android:layout_marginStart="8.0dp" android:layout_toEndOf="@id/iconTerms" />
+        </RelativeLayout>
+        <androidx.appcompat.widget.AppCompatImageView android:layout_width="match_parent" android:layout_height="1.0dp" android:src="@drawable/image_line" android:layout_marginHorizontal="12.0dp" />
+        <RelativeLayout android:id="@id/layoutVersion" android:visibility="visible" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginHorizontal="12.0dp">
+            <androidx.appcompat.widget.AppCompatImageView android:id="@id/iconVersion" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/icon_version" android:layout_centerVertical="true" />
+            <androidx.appcompat.widget.AppCompatTextView android:textSize="16.0sp" android:id="@id/app_version" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/ph_version" android:layout_centerVertical="true" android:fontFamily="@font/poppins_regular" android:layout_marginStart="8.0dp" android:layout_toEndOf="@id/iconVersion" />
+        </RelativeLayout>
+    </LinearLayout>
+    <com.zipoapps.ads.banner.PhShimmerBannerAdView android:id="@id/layoutAds" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true" app:banner_size="adaptive_anchored" />
+</RelativeLayout>

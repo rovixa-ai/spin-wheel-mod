@@ -1,0 +1,168 @@
+.class public final Lcom/yandex/div2/DivTextRangeMaskBaseJsonParser$TemplateParserImpl;
+.super Ljava/lang/Object;
+.source "DivTextRangeMaskBaseJsonParser.kt"
+
+# interfaces
+.implements Lcom/yandex/div/serialization/TemplateParser;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/yandex/div2/DivTextRangeMaskBaseJsonParser;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = "TemplateParserImpl"
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Ljava/lang/Object;",
+        "Lcom/yandex/div/serialization/TemplateParser<",
+        "Lorg/json/JSONObject;",
+        "Lcom/yandex/div2/DivTextRangeMaskBaseTemplate;",
+        ">;"
+    }
+.end annotation
+
+.annotation runtime Lkotlin/Metadata;
+    d1 = {
+        "\u0000\u0012\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\u0018\u00002\u000e\u0012\u0004\u0012\u00020\u0002\u0012\u0004\u0012\u00020\u00030\u0001\u00a8\u0006\u0004"
+    }
+    d2 = {
+        "Lcom/yandex/div2/DivTextRangeMaskBaseJsonParser$TemplateParserImpl;",
+        "Lcom/yandex/div/serialization/TemplateParser;",
+        "Lorg/json/JSONObject;",
+        "Lcom/yandex/div2/DivTextRangeMaskBaseTemplate;",
+        "div-data_release"
+    }
+    k = 0x1
+    mv = {
+        0x1,
+        0x8,
+        0x0
+    }
+    xi = 0x30
+.end annotation
+
+
+# virtual methods
+.method public final deserialize(Lcom/yandex/div/serialization/ParsingContext;Lcom/yandex/div/data/EntityTemplate;Ljava/lang/Object;)Lcom/yandex/div/data/EntityTemplate;
+    .locals 7
+
+    .line 1
+    check-cast p2, Lcom/yandex/div2/DivTextRangeMaskBaseTemplate;
+
+    .line 2
+    .line 3
+    move-object v1, p3
+
+    .line 4
+    check-cast v1, Lorg/json/JSONObject;
+
+    .line 5
+    .line 6
+    invoke-interface {p1}, Lcom/yandex/div/serialization/ParsingContext;->getAllowPropertyOverride()Z
+
+    .line 7
+    .line 8
+    .line 9
+    move-result v4
+
+    .line 10
+    invoke-static {p1}, Lcom/yandex/div/serialization/ParsingContextKt;->restrictPropertyOverride(Lcom/yandex/div/serialization/ParsingContext;)Lcom/yandex/div/serialization/ParsingContext;
+
+    .line 11
+    .line 12
+    .line 13
+    move-result-object v0
+
+    .line 14
+    new-instance p1, Lcom/yandex/div2/DivTextRangeMaskBaseTemplate;
+
+    .line 15
+    .line 16
+    sget-object v3, Lcom/yandex/div/internal/parser/TypeHelpersKt;->TYPE_HELPER_BOOLEAN:Lcom/yandex/div/internal/parser/TypeHelper;
+
+    .line 17
+    .line 18
+    if-eqz p2, :cond_0
+
+    .line 19
+    .line 20
+    iget-object p2, p2, Lcom/yandex/div2/DivTextRangeMaskBaseTemplate;->a:Lcom/yandex/div/internal/template/Field;
+
+    .line 21
+    .line 22
+    :goto_0
+    move-object v5, p2
+
+    .line 23
+    goto :goto_1
+
+    .line 24
+    :cond_0
+    const/4 p2, 0x0
+
+    .line 25
+    goto :goto_0
+
+    .line 26
+    :goto_1
+    sget-object v6, Lcom/yandex/div/internal/parser/ParsingConvertersKt;->ANY_TO_BOOLEAN:Lkotlin/jvm/functions/Function1;
+
+    .line 27
+    .line 28
+    const-string v2, "is_enabled"
+
+    .line 29
+    .line 30
+    invoke-static/range {v0 .. v6}, Lcom/yandex/div/internal/parser/JsonFieldParser;->readOptionalFieldWithExpression(Lcom/yandex/div/serialization/ParsingContext;Lorg/json/JSONObject;Ljava/lang/String;Lcom/yandex/div/internal/parser/TypeHelper;ZLcom/yandex/div/internal/template/Field;Lkotlin/jvm/functions/Function1;)Lcom/yandex/div/internal/template/Field;
+
+    .line 31
+    .line 32
+    .line 33
+    move-result-object p2
+
+    .line 34
+    invoke-direct {p1, p2}, Lcom/yandex/div2/DivTextRangeMaskBaseTemplate;-><init>(Lcom/yandex/div/internal/template/Field;)V
+
+    .line 35
+    .line 36
+    .line 37
+    return-object p1
+.end method
+
+.method public final serialize(Lcom/yandex/div/serialization/ParsingContext;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 2
+
+    .line 1
+    check-cast p2, Lcom/yandex/div2/DivTextRangeMaskBaseTemplate;
+
+    .line 2
+    .line 3
+    new-instance v0, Lorg/json/JSONObject;
+
+    .line 4
+    .line 5
+    invoke-direct {v0}, Lorg/json/JSONObject;-><init>()V
+
+    .line 6
+    .line 7
+    .line 8
+    const-string v1, "is_enabled"
+
+    .line 9
+    .line 10
+    iget-object p2, p2, Lcom/yandex/div2/DivTextRangeMaskBaseTemplate;->a:Lcom/yandex/div/internal/template/Field;
+
+    .line 11
+    .line 12
+    invoke-static {p1, v0, v1, p2}, Lcom/yandex/div/internal/parser/JsonFieldParser;->writeExpressionField(Lcom/yandex/div/serialization/ParsingContext;Lorg/json/JSONObject;Ljava/lang/String;Lcom/yandex/div/internal/template/Field;)V
+
+    .line 13
+    .line 14
+    .line 15
+    return-object v0
+.end method

@@ -1,0 +1,45 @@
+.class public interface abstract Landroidx/media3/exoplayer/source/MediaPeriod;
+.super Ljava/lang/Object;
+.source "MediaPeriod.java"
+
+# interfaces
+.implements Landroidx/media3/exoplayer/source/SequenceableLoader;
+
+
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Landroidx/media3/exoplayer/source/MediaPeriod$Callback;
+    }
+.end annotation
+
+
+# virtual methods
+.method public abstract b(JLandroidx/media3/exoplayer/SeekParameters;)J
+.end method
+
+.method public abstract discardBuffer(JZ)V
+.end method
+
+.method public abstract e([Landroidx/media3/exoplayer/trackselection/ExoTrackSelection;[Z[Landroidx/media3/exoplayer/source/SampleStream;[ZJ)J
+.end method
+
+.method public abstract getTrackGroups()Landroidx/media3/exoplayer/source/TrackGroupArray;
+.end method
+
+.method public abstract i(Landroidx/media3/exoplayer/source/MediaPeriod$Callback;J)V
+.end method
+
+.method public abstract maybeThrowPrepareError()V
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/io/IOException;
+        }
+    .end annotation
+.end method
+
+.method public abstract readDiscontinuity()J
+.end method
+
+.method public abstract seekToUs(J)J
+.end method

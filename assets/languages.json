@@ -1,0 +1,98 @@
+[
+  {
+    "languageId": 1,
+    "languageName": "English",
+    "flag": "drawable/english",
+    "signLanguage": "en"
+  },
+  {
+    "languageId": 2,
+    "languageName": "American",
+    "flag": "drawable/america",
+    "signLanguage": "en"
+  },
+  {
+    "languageId": 3,
+    "languageName": "Hindi",
+    "flag": "drawable/india",
+    "signLanguage": "hi"
+  },
+  {
+    "languageId": 4,
+    "languageName": "French",
+    "flag": "drawable/france",
+    "signLanguage": "fr"
+  },
+  {
+    "languageId": 5,
+    "languageName": "Vietnamese",
+    "flag": "drawable/vietnam",
+    "signLanguage": "vi"
+  },
+  {
+    "languageId": 6,
+    "languageName": "Russian",
+    "flag": "drawable/russia",
+    "signLanguage": "ru"
+  },
+  {
+    "languageId": 7,
+    "languageName": "Spanish",
+    "flag": "drawable/spain",
+    "signLanguage": "es"
+  },
+  {
+    "languageId": 8,
+    "languageName": "Brazilian",
+    "flag": "drawable/brazil",
+    "signLanguage": "pt"
+  },
+  {
+    "languageId": 9,
+    "languageName": "Indonesian",
+    "flag": "drawable/indonesia",
+    "signLanguage": "in"
+  },
+  {
+    "languageId": 10,
+    "languageName": "German",
+    "flag": "drawable/germany",
+    "signLanguage": "de"
+  },
+  {
+    "languageId": 11,
+    "languageName": "Portuguese",
+    "flag": "drawable/portugal",
+    "signLanguage": "pt"
+  },
+  {
+    "languageId": 12,
+    "languageName": "Japanese",
+    "flag": "drawable/japan",
+    "signLanguage": "ja"
+  },
+  {
+    "languageId": 13,
+    "languageName": "Korean",
+    "flag": "drawable/korea",
+    "signLanguage": "ko"
+  },
+  {
+    "languageId": 14,
+    "languageName": "Malaysian",
+    "flag": "drawable/malaysia",
+    "signLanguage": "ms"
+  },
+  {
+    "languageId": 15,
+    "languageName": "Arabic",
+    "flag": "drawable/arabic",
+    "signLanguage": "ar"
+  },
+  {
+    "languageId": 16,
+    "languageName": "Thai",
+    "flag": "drawable/thai",
+    "signLanguage": "th"
+  }
+]

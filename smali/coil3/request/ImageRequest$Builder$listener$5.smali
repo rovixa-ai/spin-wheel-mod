@@ -1,0 +1,26 @@
+.class public final Lcoil3/request/ImageRequest$Builder$listener$5;
+.super Ljava/lang/Object;
+.source "ImageRequest.kt"
+
+# interfaces
+.implements Lcoil3/request/ImageRequest$Listener;
+
+
+# annotations
+.annotation runtime Lkotlin/Metadata;
+    d1 = {
+        "\u0000\u0008\n\u0000\n\u0002\u0018\u0002\n\u0000\u0008\n\u0018\u00002\u00020\u0001\u00a8\u0006\u0002"
+    }
+    d2 = {
+        "coil3/request/ImageRequest$Builder$listener$5",
+        "Lcoil3/request/ImageRequest$Listener;",
+        "coil-core_release"
+    }
+    k = 0x1
+    mv = {
+        0x2,
+        0x2,
+        0x0
+    }
+    xi = 0xb0
+.end annotation

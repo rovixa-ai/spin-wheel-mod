@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:id="@id/onBoardingFragment1" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.appcompat.widget.AppCompatImageView android:id="@id/image" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/img_obd1" android:scaleType="centerCrop" />
+    <LinearLayout android:orientation="vertical" android:id="@id/layoutText" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="60.0dp" android:layout_above="@id/view" android:layout_marginHorizontal="24.0dp">
+        <androidx.appcompat.widget.AppCompatTextView android:textSize="20.0sp" android:textColor="@color/white" android:gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/can_t_decide" android:fontFamily="@font/poppins_bold" />
+        <androidx.appcompat.widget.AppCompatTextView android:textSize="14.0sp" android:textColor="@color/white" android:gravity="center" android:layout_gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/let_spin_wheel_do_the_thinking_for_you" android:fontFamily="@font/poppins_medium" />
+    </LinearLayout>
+    <View android:id="@id/view" android:background="#d2d1d1" android:layout_width="match_parent" android:layout_height="1.0dp" android:layout_above="@id/ad_frame" />
+    <FrameLayout android:id="@id/ad_frame" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true" />
+</RelativeLayout>

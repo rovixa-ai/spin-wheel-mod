@@ -1,0 +1,48 @@
+.class public abstract Landroidx/compose/foundation/layout/FlowLayoutOverflow;
+.super Ljava/lang/Object;
+.source "FlowLayoutOverflow.kt"
+
+
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Landroidx/compose/foundation/layout/FlowLayoutOverflow$OverflowType;,
+        Landroidx/compose/foundation/layout/FlowLayoutOverflow$WhenMappings;
+    }
+.end annotation
+
+.annotation runtime Lkotlin/Deprecated;
+.end annotation
+
+.annotation runtime Lkotlin/Metadata;
+    d1 = {
+        "\u0000\u001c\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\u00087\u0018\u00002\u00020\u0001:\u0001\u0002\u0082\u0001\u0004\u0003\u0004\u0005\u0006\u00a8\u0006\u0007"
+    }
+    d2 = {
+        "Landroidx/compose/foundation/layout/FlowLayoutOverflow;",
+        "",
+        "OverflowType",
+        "Landroidx/compose/foundation/layout/ContextualFlowColumnOverflow;",
+        "Landroidx/compose/foundation/layout/ContextualFlowRowOverflow;",
+        "Landroidx/compose/foundation/layout/FlowColumnOverflow;",
+        "Landroidx/compose/foundation/layout/FlowRowOverflow;",
+        "foundation-layout"
+    }
+    k = 0x1
+    mv = {
+        0x2,
+        0x0,
+        0x0
+    }
+    xi = 0x30
+.end annotation
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    const/4 p0, 0x0
+
+    throw p0
+.end method

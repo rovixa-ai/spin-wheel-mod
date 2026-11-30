@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_enabled="false" android:color="@color/ph_contact_us_send_btn_disabled_color" />
+    <item android:color="@color/ph_contact_us_send_btn_active_color" />
+</selector>

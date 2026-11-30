@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Animation.HideIme" parent="">
+        <item name="android:windowExitAnimation">@anim/no_animation</item>
+    </style>
+    <style name="Modal" parent="@style/Modal.Base">
+        <item name="android:windowAnimationStyle">@style/Animation.HideIme</item>
+    </style>
+</resources>

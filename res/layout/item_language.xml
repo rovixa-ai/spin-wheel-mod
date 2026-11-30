@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/layoutItemLanguage" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintTop_toTopOf="parent">
+        <View android:background="@drawable/bg_setting2" android:layout_width="match_parent" android:layout_height="43.0dp" android:layout_marginTop="12.0dp" />
+        <RelativeLayout android:orientation="horizontal" android:id="@id/layoutLanguage" android:background="@drawable/bg_setting1" android:layout_width="match_parent" android:layout_height="50.0dp">
+            <de.hdodenhof.circleimageview.CircleImageView android:layout_gravity="center" android:id="@id/imageFlag" android:layout_width="30.0dp" android:layout_height="30.0dp" android:src="@drawable/english" android:layout_centerVertical="true" android:layout_marginStart="16.0dp" />
+            <androidx.appcompat.widget.AppCompatTextView android:textSize="16.0sp" android:textColor="#393c3a" android:id="@id/textLanguage" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/select_language" android:layout_centerVertical="true" android:fontFamily="@font/poppins_regular" android:layout_marginStart="8.0dp" android:layout_toEndOf="@id/imageFlag" android:paddingVertical="4.0dp" />
+            <androidx.appcompat.widget.AppCompatImageView android:id="@id/icTick" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_non_tick" android:layout_centerVertical="true" android:layout_marginEnd="16.0dp" android:layout_alignParentEnd="true" />
+        </RelativeLayout>
+    </FrameLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

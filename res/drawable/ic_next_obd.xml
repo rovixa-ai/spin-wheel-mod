@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="60.0dp" android:width="60.0dp" android:viewportWidth="60.0" android:viewportHeight="60.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <path android:fillColor="@drawable/$ic_next_obd__0" android:pathData="M29,6L29,6A24,24 0,0 1,53 30L53,30A24,24 0,0 1,29 54L29,54A24,24 0,0 1,5 30L5,30A24,24 0,0 1,29 6z" />
+    <path android:fillColor="#00000000" android:pathData="M21,30H37M37,30L31,24M37,30L31,36" android:strokeColor="#fdfcff" android:strokeWidth="2.0" android:strokeLineCap="round" android:strokeLineJoin="round" />
+    <group>
+        <clip-path android:pathData="M60,30C60,46.569 46.569,60 30,60C13.432,60 0,46.569 0,30C0,13.432 13.432,0 30,0C46.569,0 60,13.432 60,30ZM3.008,30C3.008,44.907 15.093,56.992 30,56.992C44.907,56.992 56.992,44.907 56.992,30C56.992,15.093 44.907,3.008 30,3.008C15.093,3.008 3.008,15.093 3.008,30Z" />
+        <path android:fillColor="#00000000" android:pathData="M60,30C60,46.569 46.569,60 30,60C13.432,60 0,46.569 0,30C0,13.432 13.432,0 30,0C46.569,0 60,13.432 60,30ZM3.008,30C3.008,44.907 15.093,56.992 30,56.992C44.907,56.992 56.992,44.907 56.992,30C56.992,15.093 44.907,3.008 30,3.008C15.093,3.008 3.008,15.093 3.008,30Z" android:strokeColor="@drawable/$ic_next_obd__1" android:strokeWidth="8.0" />
+    </group>
+</vector>
